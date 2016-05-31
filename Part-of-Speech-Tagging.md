@@ -10,11 +10,12 @@ nlp.sentence("John's family").terms[0].pos
 ```
 
 The [brill-based](https://en.wikipedia.org/wiki/Brill_tagger) pos-tagger used in nlp_compromise briefly works as follows:
-```
-* Lexicon lookup for known-words and their most-frequent tag, like *'walk'*
-* Suffix/Regex patterns to identify unknown words, like *'All mimsy were the borogoves'*
-* Sentence-level post-processing to identify mis-characterized terms, like *'walk the walk' (Verb the Noun)*
-```
+
+* **[[Lexicon]] lookup** for known-words and their most-frequent tag, like *'walk'*
+* **Suffix/Regex patterns** to identify unknown words, like *'All mimsy were the borogoves'*
+* **Sentence-level post-processing** to identify mis-characterized terms, like *'walk the walk' (Verb the Noun)*
+* **[[Chunking|Tokenization]]** of neighbouring words, where appropriate
+it runs a few times, until settled. It's pretty quick.
 you can view the high-level source [here](https://github.com/nlp-compromise/nlp_compromise/blob/master/src/sentence/pos/tagger.js#L52).
 
 Some tags in nlp_comp are also classes, with ad-hoc methods to extend `Term`.
