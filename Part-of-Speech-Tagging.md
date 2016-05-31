@@ -15,6 +15,7 @@ The [brill-based](https://en.wikipedia.org/wiki/Brill_tagger) pos-tagger used in
 * **Suffix/Regex patterns** to identify unknown words, like *'All mimsy were the borogoves'*
 * **Sentence-level post-processing** to identify mis-characterized terms, like *'walk the walk' (Verb the Noun)*
 * **[[Chunking|Tokenization]]** of neighbouring words, where appropriate
+* Eventual fallback of unknown words to `Noun`, like *'lactobacillus'*
 it runs a few times, until settled. It's pretty quick.
 you can view the high-level source [here](https://github.com/nlp-compromise/nlp_compromise/blob/master/src/sentence/pos/tagger.js#L52).
 
