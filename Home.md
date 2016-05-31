@@ -1,6 +1,6 @@
 **nlp_compromise** aims to make interpreting and manipulating written text as easy and straightforward as possible.
 
-It also works under the constraint of being a single-file, immediate-use web-library, for cases appropriate for the accuracy of rule-based NLP.
+It also works under the constraint of being a **single-file, immediate-use** web-library, for cases appropriate for the accuracy of rule-based NLP.
 
 check it out on [cdnjs](https://cdnjs.com/libraries/nlp_compromise) or [npm](https://www.npmjs.com/package/nlp_compromise).
 
