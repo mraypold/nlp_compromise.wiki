@@ -21,4 +21,5 @@ In brief, these combinations of terms should all resolve to one Term object.
 * "Aircraft designer"
 * "will have walked"
 * "New York"
+
 There is also a [list of common multi-word idioms](https://github.com/nlp-compromise/nlp_compromise/blob/master/src/data/multiples.js)
