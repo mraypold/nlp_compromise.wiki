@@ -15,15 +15,7 @@ nlp.verb("speak").conjugate();
 //similarly,
 nlp.verb("spoken").conjugate();
 // { past: 'spoke',
-//   infinitive: 'speak',
-//   gerund: 'speaking',
-//   actor: 'speaker',
-//   present: 'speaks',
-//   future: 'will speak',
-//   perfect: 'have spoken',
-//   pluperfect: 'had spoken',
-//   future_perfect: 'will have spoken'
-// }
+//    ...
 
 //and also:
 nlp.verb("speaking").conjugation();
