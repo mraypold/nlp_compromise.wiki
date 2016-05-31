@@ -7,4 +7,6 @@ check it out on [cdnjs](https://cdnjs.com/libraries/nlp_compromise) or [npm](htt
 
 or see a [simple demo](https://github.com/nlp-compromise/nlp_compromise/blob/master/demo/simple_demo.html) to get started.
 
-Feel free to edit this wiki, as you wish. Join the [slack group](http://superscript-slackin.herokuapp.com) to bubble some ideas, or [email the benevolent dictator, spencer](mailto:spencermountain@gmail.com).
+Feel free to edit this wiki, as you wish. Join the [slack group](http://superscript-slackin.herokuapp.com) to bubble some ideas. 
+
+You can also email the benevolent dictator, [spencer](mailto:spencermountain@gmail.com).
