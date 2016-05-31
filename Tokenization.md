@@ -1,6 +1,6 @@
 **Tokenization**, or **Lumping** is an important part of understanding the interpretation of terms.
 
-Broadly, **[[Sentences|Sentence-parsing]] are composed of a list of `Term` objects.
+Broadly, **[[Sentences|Sentence-parsing]]** are composed of a list of `Term` objects.
 
 A lot of care, and subjective judgement, has been put into decisions about where and when to lump/split terms.
 It is also a careful matter in which order things are lumped, while POS-judgements are being made.
