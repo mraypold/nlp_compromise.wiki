@@ -1,4 +1,4 @@
-**Tokenization**, or **Lumping** is an important part of understanding the interpretation of terms.
+**Tokenization**, or **Lumping** is the way multiple-word terms can be treated as one thing.
 
 Broadly, **[[Sentences|Sentence-parsing]]** are composed of a list of `Term` objects.
 
