@@ -6,11 +6,13 @@ It can be retrieved and inspected with the `nlp.lexicon()` method:
 
 ```javascript
 nlp.lexicon()
-//{
-//  nice: 'Adjective',
-//  walk: 'Infinitive'
-//...
-//}
+/*
+{
+ nice: 'Adjective',
+ walk: 'Infinitive'
+ ...
+}
+*/
 ```
 It's built at runtime through conjugation and transformation of a [few seed datasets](https://github.com/nlp-compromise/nlp_compromise/tree/master/src/data).
 
