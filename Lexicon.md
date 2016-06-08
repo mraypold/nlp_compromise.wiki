@@ -21,7 +21,6 @@ It's not intended to be used independently, as it is been diffed with the word-s
 ```javascript
 lexicon = nlp.lexicon()
 lexicon["apple"] = "Person" // augment it
-let s = nlp.sentence('apple', {lexicon:lexicon}); // use the new lexicon for tagging
-console.log(s.tags()); // apples are now people
-// ['Person']
+let s = nlp.sentence('apples are nice', {lexicon:lexicon}); // use the new lexicon for tagging
+console.log(s.tags()); // apples are now people => ['Person', 'Copula', 'Adjective']
 ```
