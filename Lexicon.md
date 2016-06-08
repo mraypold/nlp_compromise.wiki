@@ -5,14 +5,12 @@ The `nlp_compromise` lexicon is a javascript object containing a seed of known w
 It can be retrieved and inspected with the `nlp.lexicon()` method:
 
 ```javascript
-nlp.lexicon()
-/*
+nlp.lexicon() /* =>
 {
  nice: 'Adjective',
  walk: 'Infinitive'
  ...
-}
-*/
+} */
 ```
 It's built at runtime through conjugation and transformation of a [few seed datasets](https://github.com/nlp-compromise/nlp_compromise/tree/master/src/data).
 
