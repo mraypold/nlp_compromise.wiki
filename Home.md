@@ -8,7 +8,7 @@ Check it out on [cdnjs](https://cdnjs.com/libraries/nlp_compromise) or [npm](htt
 
 # Getting Started
 
-See a [simple usage](https://github.com/nlp-compromise/nlp_compromise/blob/master/demo/simple_demo.html) to get started.
+See a [the getting started page](https://github.com/nlp-compromise/nlp_compromise/wiki/Getting-Started).
 
 # Contribution
 
