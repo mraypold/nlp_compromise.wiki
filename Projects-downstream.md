@@ -1,0 +1,16 @@
+## UI
+* [Min browser](https://minbrowser.github.io/min/) - a minimalist web-browser
+
+## Bots
+* [Ava.ai](https://github.com/ava-ia/core) - virtual assistant
+* [Begin.com](http://begin.com) - task management bot
+* [Koi](https://github.com/Wildhoney/Koi) - voice-directed virtual assistant
+* [VoicePlay](https://github.com/tajddin/voiceplay) - amazon echo skill for mediaplayers
+
+## Language manipulation
+* [Hulkify]() 
+
+## Software tools
+* [Topick](https://github.com/siawyoung/topick) - Topic-extraction in html
+* [Ngrammer](https://github.com/claudiorodriguez/ngrammer) - sourcecode analysis
+* [EventSource](https://github.com/lgomez/eventsourced) - software state-change analysis
