@@ -8,7 +8,7 @@
 * [VoicePlay](https://github.com/tajddin/voiceplay) - amazon echo skill for mediaplayers
 
 ## Language manipulation
-* [Hulkify]() 
+* [Hulkify](https://www.npmjs.com/package/hulkify) - "HULK VERY HAPPY!!"
 
 ## Software tools
 * [Topick](https://github.com/siawyoung/topick) - Topic-extraction in html
