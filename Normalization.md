@@ -1,5 +1,3 @@
-
-##Normalisation
 nlp_compromise has three levels of text normalisation:
 ### Text
 Ensures sane whitespace:
