@@ -1,5 +1,3 @@
-# The Lexicon
-
 The `nlp_compromise` lexicon is a javascript object containing a seed of known words, and their most likely part-of-speech.
 
 It can be retrieved and inspected with the `nlp.lexicon()` method:
@@ -16,7 +14,7 @@ It's built at runtime through conjugation and transformation of a [few seed data
 
 It's not intended to be used independently, as it is been diffed with the word-suffix rules, as to not offer redundant classification.
 
-
+#Adding words
 
 ```javascript
 lexicon = nlp.lexicon()
