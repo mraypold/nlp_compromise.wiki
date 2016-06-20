@@ -22,3 +22,14 @@ lexicon["apple"] = "Person" // augment it
 let s = nlp.sentence('apples are nice', {lexicon:lexicon}); // use the new lexicon for tagging
 console.log(s.tags()); // apples are now people => ['Person', 'Copula', 'Adjective']
 ```
+
+##Alternative (to be added to next build)
+
+```javascript
+let lex = nlp.lexicon({'apple': 'Person',
+                       'jackie': 'Adverb',
+                       'amazing': 'Noun'
+                       });
+let s = nlp.sentence('apple jackie amazing', {lexicon:lexicon}); // use the new lexicon for tagging
+console.log(s.tags()); // apples are now people => ['Person', 'Adverb', 'Noun']
+```
