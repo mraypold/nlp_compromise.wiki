@@ -31,5 +31,5 @@ let lex = nlp.lexicon({'apple': 'Person',
                        'amazing': 'Noun'
                        });
 let s = nlp.sentence('apple jackie amazing', {lexicon:lexicon}); // use the new lexicon for tagging
-console.log(s.tags()); // apples are now people => ['Person', 'Adverb', 'Noun']
+console.log(s.tags()); // => ['Person', 'Adverb', 'Noun']
 ```
