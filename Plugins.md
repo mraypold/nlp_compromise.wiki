@@ -36,7 +36,7 @@ w.fun()
 // Sentence "work is fun!"
 ```
 
-see a [basic plugin example](../plugins/demo)
+see a [basic plugin example](../../tree/master/plugins/demo)
 
 ###Existing plugins:
 * [English simplification](../../tree/master/plugins/simple_english) - swaps hard words for their simpler synonyms
