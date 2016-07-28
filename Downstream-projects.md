@@ -14,3 +14,4 @@
 * [Topick](https://github.com/siawyoung/topick) - Topic-extraction in html
 * [Ngrammer](https://github.com/claudiorodriguez/ngrammer) - sourcecode analysis
 * [EventSource](https://github.com/lgomez/eventsourced) - software state-change analysis
+* [Eventn](https://eventn.com) - interpretation and manipulation [of sms messages](https://eventn.com/recipes/text-parsing-with-nlp-compromise) as-a-service
