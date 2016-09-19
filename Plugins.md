@@ -14,7 +14,7 @@ let w = nlp_compromise.term('work');
 w.fun()
 // "work!"
 ```
-see a [basic plugin example](../plugins/demo)
+see a [basic plugin example](../../tree/master/plugins/demo)
 
 **New in v3**
 
