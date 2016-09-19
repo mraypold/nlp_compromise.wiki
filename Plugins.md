@@ -14,7 +14,7 @@ let w = nlp_compromise.term('work');
 w.fun()
 // "work!"
 ```
-see a [basic plugin example](../../tree/master/plugins/demo)
+see a [basic plugin example](../tree/master/plugins/demo)
 
 **New in v3**
 
@@ -36,8 +36,8 @@ w.fun()
 // Sentence "work is fun!"
 ```
 
-see a [basic plugin example](../../tree/master/plugins/demo)
+see a [basic plugin example](../tree/master/plugins/demo)
 
 ###Existing plugins:
-* [English simplification](../../tree/master/plugins/simple_english) - swaps hard words for their simpler synonyms
-* [valley_girl abstraction](../../tree/master/plugins/valley_girl) - adds 'like' etc.
+* [English simplification](../tree/master/plugins/simple_english) - swaps hard words for their simpler synonyms
+* [valley_girl abstraction](../tree/master/plugins/valley_girl) - adds 'like' etc.
